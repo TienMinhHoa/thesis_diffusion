@@ -1,0 +1,4 @@
+patch_size: 8
+N_in_channels: 20
+N_out_channels: 20
+num_blocks: 8
